@@ -27,6 +27,7 @@ namespace PasteIntoFile {
         private sealed class Window : NativeWindow, IDisposable {
             private static int WM_HOTKEY = 0x0312;
             private static int WM_CLIPBOARDUPDATE = 0x031D;
+            private static int WM_SETTINGCHANGE = 0x001A;
 
             public Window() {
                 // create the handle for the window.
@@ -54,10 +55,15 @@ namespace PasteIntoFile {
                 if (m.Msg == WM_CLIPBOARDUPDATE) {
                     ClipboardChanged?.Invoke(this, EventArgs.Empty);
                 }
+
+                if (m.Msg == WM_SETTINGCHANGE) {
+                    SettingsChanged?.Invoke(this, EventArgs.Empty);
+                }
             }
 
             public event EventHandler<KeyPressedEventArgs> KeyPressed;
             public event EventHandler ClipboardChanged;
+            public event EventHandler SettingsChanged;
 
             #region IDisposable Members
 
@@ -81,6 +87,7 @@ namespace PasteIntoFile {
             _window.KeyPressed += delegate (object sender, KeyPressedEventArgs args) {
                 KeyPressed?.Invoke(this, args);
             };
+            _window.SettingsChanged += (s, e) => SettingsChanged?.Invoke(this, e);
 
             // Map window clipboard events to the monitor, with safe access handling
             _window.ClipboardChanged += (s, e) => {
@@ -126,6 +133,8 @@ namespace PasteIntoFile {
         /// Fired when the clipboard was changed and the new content is accessible
         /// </summary>
         public event EventHandler ClipboardChanged;
+
+        public event EventHandler SettingsChanged;
 
         public bool IsClipboardMonitoring => _clipboardMonitoring;
 

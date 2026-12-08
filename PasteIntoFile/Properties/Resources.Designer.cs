@@ -70,6 +70,16 @@ namespace PasteIntoFile.Properties {
         }
 
         /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Icon similar to (Icon).
+        /// </summary>
+        internal static System.Drawing.Icon app_icon_dark {
+            get {
+                object obj = ResourceManager.GetObject("app_icon_dark", resourceCulture);
+                return ((System.Drawing.Icon)(obj));
+            }
+        }
+
+        /// <summary>
         ///   Looks up a localized string similar to Paste Into File.
         /// </summary>
         internal static string app_title {
@@ -597,7 +607,7 @@ namespace PasteIntoFile.Properties {
         }
 
         /// <summary>
-        ///   Looks up a localized string similar to Subfolder template.
+        ///   Looks up a localized string similar to Folder template.
         /// </summary>
         internal static string str_subfolder_template {
             get {
@@ -646,7 +656,7 @@ namespace PasteIntoFile.Properties {
         }
 
         /// <summary>
-        ///   Looks up a localized string similar to The subfolder template is appended to the folder path when executing Paste Into File with pressed CTRL key. Absolute paths are also supported and will replace the folder..
+        ///   Looks up a localized string similar to The folder template is appended to the folder path when executing Paste Into File with pressed CTRL key. Absolute paths are also supported and will replace the folder..
         /// </summary>
         internal static string str_template_edit_subfolder_info {
             get {

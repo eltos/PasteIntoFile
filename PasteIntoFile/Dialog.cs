@@ -57,7 +57,7 @@ namespace PasteIntoFile {
             InitializeComponent();
             AllowAlwaysOnTop();
 
-            Icon = Resources.app_icon;
+            Icon = RegistryUtil.IsDarkMode() ? Resources.app_icon : Resources.app_icon_dark;
             Text = Resources.app_title;
             var versionstr = ProductVersion;
 #if DEBUG

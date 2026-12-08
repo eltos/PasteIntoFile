@@ -325,7 +325,11 @@ namespace PasteIntoFile {
 
                 // Tray icon
                 NotifyIcon icon = new NotifyIcon();
-                icon.Icon = Resources.app_icon;
+                void UpdateTrayIcon() {
+                    icon.Icon = RegistryUtil.IsDarkTaskbar() ? Resources.app_icon : Resources.app_icon_dark;
+                }
+                UpdateTrayIcon();
+                monitor.SettingsChanged += (s, e) => UpdateTrayIcon();
                 icon.Text = Resources.app_title;
                 icon.ContextMenu = new ContextMenu(new[] {
                     new MenuItem(Resources.str_open_paste_into_file, (s, e) => new Dialog(showDialogOverwrite: true).Show()),

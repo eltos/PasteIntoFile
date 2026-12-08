@@ -134,6 +134,7 @@
     <ItemGroup>
         <Content Include="Resources\icon.ico" />
         <Content Include="Resources\icon.png" />
+        <Content Include="Resources\icon_dark.ico" />
     </ItemGroup>
     <ItemGroup>
         <COMReference Include="SHDocVw">

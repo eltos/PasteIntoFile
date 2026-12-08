@@ -190,6 +190,15 @@ namespace PasteIntoFile {
             return false;
         }
 
+        public static bool IsDarkTaskbar() {
+            try {
+                var v = Registry.GetValue(@"HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Themes\Personalize", "SystemUsesLightTheme", "0");
+                return v != null && v.ToString() == "0";
+            } catch {
+                return false;
+            }
+        }
+
 
         /// <summary>
         /// The path to the key where Windows looks for startup applications

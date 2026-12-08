@@ -21,7 +21,7 @@ namespace PasteIntoFile {
             InitializeComponent();
 
 
-            Icon = Resources.app_icon;
+            Icon = RegistryUtil.IsDarkMode() ? Resources.app_icon : Resources.app_icon_dark;
             var preset = "";
             switch (this.template) {
                 case Template.FILENAME:
