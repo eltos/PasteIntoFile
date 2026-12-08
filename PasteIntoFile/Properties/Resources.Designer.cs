@@ -70,6 +70,16 @@ namespace PasteIntoFile.Properties {
         }
 
         /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Icon similar to (Icon).
+        /// </summary>
+        internal static System.Drawing.Icon tray_icon_dark {
+            get {
+                object obj = ResourceManager.GetObject("tray_icon_dark", resourceCulture);
+                return ((System.Drawing.Icon)(obj));
+            }
+        }
+
+        /// <summary>
         ///   Looks up a localized string similar to Paste Into File.
         /// </summary>
         internal static string app_title {
