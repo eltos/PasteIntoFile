@@ -23,7 +23,7 @@ namespace PasteIntoFile {
             Settings.Default.Reload(); // load modifications made from other instance
 
 
-            Icon = Resources.app_icon;
+            Icon = RegistryUtil.IsDarkMode() ? Resources.app_icon : Resources.app_icon_dark;
             Text = Resources.app_title;
 
             autoSaveCheckBox.Checked = Settings.Default.autoSave;

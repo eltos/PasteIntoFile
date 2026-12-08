@@ -326,7 +326,7 @@ namespace PasteIntoFile {
                 // Tray icon
                 NotifyIcon icon = new NotifyIcon();
                 void UpdateTrayIcon() {
-                    icon.Icon = RegistryUtil.IsLightTaskbar() ? Resources.tray_icon_dark : Resources.app_icon;
+                    icon.Icon = RegistryUtil.IsDarkTaskbar() ? Resources.app_icon : Resources.app_icon_dark;
                 }
                 UpdateTrayIcon();
                 monitor.SettingsChanged += (s, e) => UpdateTrayIcon();
