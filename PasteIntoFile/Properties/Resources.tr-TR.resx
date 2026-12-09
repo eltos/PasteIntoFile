@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- Microsoft ResX Schema Version 2.0 -->
+  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <!-- Data -->
+  <data name="app_icon" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icon.ico;System.Drawing.Icon, System.Drawing, Version=4.0.0.0, Culture=neutral</value>
+  </data>
+  <data name="app_icon_dark" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icon_dark.ico;System.Drawing.Icon, System.Drawing, Version=4.0.0.0, Culture=neutral</value>
+  </data>
+  <data name="str_save" xml:space="preserve">
+    <value>Kaydet</value>
+  </data>
+  <data name="str_filename" xml:space="preserve">
+    <value>Dosya Adı</value>
+    <comment>Filename to save as
+</comment>
+  </data>
+  <data name="str_extension" xml:space="preserve">
+    <value>Uzantı</value>
+    <comment>File extension / type to save as
+</comment>
+  </data>
+  <data name="str_location" xml:space="preserve">
+    <value>Klasör</value>
+    <comment>Folder path location to save file into</comment>
+  </data>
+  <data name="str_message_run_as_admin" xml:space="preserve">
+    <value>Lütfen uygulamayı yönetici olarak çalıştrın!</value>
+  </data>
+  <data name="str_contextentry" xml:space="preserve">
+    <value>Dosyaya olarak yapıştır</value>
+    <comment>Context menu entry for pasting</comment>
+  </data>
+  <data name="str_select_folder" xml:space="preserve">
+    <value>Bu dosyayı kaydetmek için bir klasör seçin</value>
+    <comment>str_select_folder
+Tooltip</comment>
+  </data>
+  <data name="str_autosave_infotext" xml:space="preserve">
+    <value>Dosyalar artık dosya adı ve uzantısı sorulmaksızın otomatik olarak kaydedilir. Bunun yerine, oluşturulan dosya, explorer penceresinde yeniden adlandırılmak üzere seçili hâle gelir. İletişim kutusunu tekrar görüntülemek için, PasteIntoFile çalıştırılabilir dosyasını herhangibir argüman belirtmeden çalıştırın, ya da sağ tık menüsüsündeki öğesini seçerken SHIFT tuşunu basılı tutun.</value>
+  </data>
+  <data name="str_noclip_text" xml:space="preserve">
+    <value>Pano boş veya desteklenmeyen veriler içeriyor</value>
+  </data>
+  <data name="str_wizard_title" xml:space="preserve">
+    <value>Paste Into File'a hoşgeldiniz!</value>
+  </data>
+  <data name="str_clear_clipboard" xml:space="preserve">
+    <value>Panoyu temizle</value>
+    <comment>Checkbox to clear clipboard after saving
+</comment>
+  </data>
+  <data name="str_main_info" xml:space="preserve">
+    <value>Bu projeyi Github'da görüntüleyin</value>
+  </data>
+  <data name="str_wizard_contextentry_info" xml:space="preserve">
+    <value>Dosya Gezgini sağ tık menüsüne öğeler ekleyerek, sağ tıklama yoluyla pano içeriğini doğrudan dosya olarak yapıştırabilir veya mevcut bir dosyanın içeriğini doğrudan panoya kopyalayabilirsiniz.</value>
+  </data>
+  <data name="str_wizard_contextentry_title" xml:space="preserve">
+    <value>Sağ tık menüsü seçenekleri</value>
+  </data>
+  <data name="str_version" xml:space="preserve">
+    <value>Sürüm {0}</value>
+    <comment>Program version info
+</comment>
+  </data>
+  <data name="str_preview" xml:space="preserve">
+    <value>Ön İzleme</value>
+  </data>
+  <data name="str_preview_image" xml:space="preserve">
+    <value>Görsel önizlemesi ({0}x{1} px)</value>
+  </data>
+  <data name="str_preview_text" xml:space="preserve">
+    <value>Metin önizlemesi ({0} chars, {1} lines)</value>
+  </data>
+  <data name="str_file_exists_directory" xml:space="preserve">
+    <value>{0} konumunda aynı ada sahip bir dizin zaten mevcut.</value>
+  </data>
+  <data name="str_file_exists" xml:space="preserve">
+    <value>{0} dosyası zaten mevcut.
+Üzerine yazılmasını istiyor musunuz?</value>
+  </data>
+  <data name="str_autosave_checkbox" xml:space="preserve">
+    <value>Otomatik kaydet (bu pencereyi atla)</value>
+    <comment>Checkbox to toggle autosave mode, for which no pop-up dialog is displayed, but the file is directly saved without prompt.
+</comment>
+  </data>
+  <data name="str_wizard_autosave_title" xml:space="preserve">
+    <value>Dosyayı sormadan otomatik olarak kaydet</value>
+  </data>
+  <data name="str_wizard_autosave_button" xml:space="preserve">
+    <value>Otomatik kaydetmeyi etkinleştir</value>
+  </data>
+  <data name="str_wizard_finish" xml:space="preserve">
+    <value>Kurulumu tamamla</value>
+  </data>
+  <data name="str_wizard_autosave_info" xml:space="preserve">
+    <value>Bu özellik etkinleştirildiğinde, dosya adı ve uzantısı girilmesini isteyen iletişim kutusu atlanır. Bunun yerine dosya, otomatik olarak belirlenen bir biçimde doğrudan kaydedilir ve dosya gezgini penceresinde yeniden adlandırılmak üzere seçili hale gelir (alt klasörlere yapıştırma yapıldığında, bu işlem yeni bir gezgin penceresinin açılmasına neden olabilir). Bu ayarı geçici olarak tersine çevirmek için, "Dosyaya kaydet" işlevini çalıştırırken SHIFT tuşunu basılı tutun.</value>
+  </data>
+  <data name="str_continuous_mode" xml:space="preserve">
+    <value>Toplu işlem modu</value>
+    <comment>Checkbox for batch mode, in which files are automatically saved every time new data is copied
+</comment>
+  </data>
+  <data name="str_n_saved" xml:space="preserve">
+    <value>Kaydedilen {0}</value>
+  </data>
+  <data name="str_edit_template" xml:space="preserve">
+    <value>Şablonu düzenle</value>
+  </data>
+  <data name="str_accept" xml:space="preserve">
+    <value>Tamam</value>
+  </data>
+  <data name="str_cancel" xml:space="preserve">
+    <value>İptal</value>
+  </data>
+  <data name="str_template_edit_info" xml:space="preserve">
+    <value>Aşağıdaki değişkenler desteklenmektedir:
+  	{0}  	Tarih ve zaman
+  	{1}  	Toplu moddaki kaydetme sayısı
+  	{2}  	Panoya kopyalanmış metin
+Biçimlendirme belirleyicileri hakkında ayrıntılı bilgi için &lt;a&gt;buraya tıklayın&lt;/a&gt;.</value>
+  </data>
+  <data name="str_filename_template" xml:space="preserve">
+    <value>Dosya ismi şablonu</value>
+  </data>
+  <data name="str_continuous_mode_enabled_ask_savenow" xml:space="preserve">
+    <value>Toplu modda, yeni veriler kopyalandığı anda, pano içeriği otomatik olarak kaydedilecektir.
+
+Mevcut pano içeriği şimdi kaydedilsin mi?</value>
+  </data>
+  <data name="str_invalid_character" xml:space="preserve">
+    <value>Geçersiz karakter: {0}</value>
+  </data>
+  <data name="str_contextentry_copyfromfile" xml:space="preserve">
+    <value>Dosya içeriğini kopyala</value>
+    <comment>Context menu entry for copying
+</comment>
+  </data>
+  <data name="str_copy_failed_unknown_format" xml:space="preserve">
+    <value>{0} anlaşılamayan veriler içerdiği için pano'ya kopyalanamadı.</value>
+  </data>
+  <data name="str_error_cliboard_format_missmatch" xml:space="preserve">
+    <value>Pano {0} uzantısıyla kaydedilebilecek bir veri içermiyor veya kaydetme işlemi başarısız oldu.</value>
+  </data>
+  <data name="str_preview_html" xml:space="preserve">
+    <value>HTML önizlemesi</value>
+  </data>
+  <data name="str_preview_url" xml:space="preserve">
+    <value>URL önizlemesi</value>
+  </data>
+  <data name="str_preview_csv" xml:space="preserve">
+    <value>CSV önizlemesi</value>
+  </data>
+  <data name="str_preview_sylk" xml:space="preserve">
+    <value>Symbolic Link (SYLK) önizlemesi</value>
+  </data>
+  <data name="str_preview_rtf" xml:space="preserve">
+    <value>Zengin metin önizlemesi</value>
+  </data>
+  <data name="str_preview_dif" xml:space="preserve">
+    <value>Data Interchange önizlemesi</value>
+  </data>
+  <data name="str_exit" xml:space="preserve">
+    <value>Çıkış</value>
+  </data>
+  <data name="str_open_paste_into_file" xml:space="preserve">
+    <value>Paste Into File'ı aç</value>
+  </data>
+  <data name="str_settings" xml:space="preserve">
+    <value>Ayarlar</value>
+  </data>
+  <data name="str_wizard_tray_title" xml:space="preserve">
+    <value>Otomatik başlatmayı ve kısayol tuşlarını etkinleştir</value>
+  </data>
+  <data name="str_wizard_tray_autostart_button" xml:space="preserve">
+    <value>Sistem tepsisinde otomatik başlat</value>
+  </data>
+  <data name="str_wizard_tray_info" xml:space="preserve">
+    <value>Etkinleştirildiğinde, Paste Into File uygulaması Windows başlangıcında çalışmaya başlar ve sistem tepsisinde (bildirim alanında) çalışmaya devam eder. Bu sayede, WIN+ALT+V tuşlarına basarak Paste Into File'ı kullanılabilir (dosya içeriğini kopyalamak için ise WIN+ALT+C tuşlarını kullanabilir) hale gelirsiniz.
+Ayrıca, pano yamalama özelliğini de etkinleştirebilirsiniz. Bu özellik panoyu izleyerek otomatik olarak gerekli düzenlemeleri yapar; böylece Dosya Gezgini içinde CTRL+V kısayolunu kullanabilmenizi sağlar.
+Bu ayarlar, bir sonraki oturum açma işleminden itibaren geçerli olacaktır.</value>
+  </data>
+  <data name="str_copy_failed_not_single_file" xml:space="preserve">
+    <value>Dosya içeriğini kopyalamak için lütfen tek bir dosya seçin</value>
+    <comment>Error message displayed when trying to copy file contents to clipboard while the number of selected files does not equal 1</comment>
+  </data>
+  <data name="str_preview_files" xml:space="preserve">
+    <value>Dosya listesi önizlemesi ({0} dosya ve klasör)</value>
+  </data>
+  <data name="str_wizard_tray_patching_button" xml:space="preserve">
+    <value>Pano yamalamayı etkinleştir (deneysel)</value>
+  </data>
+  <data name="str_version_update_available" xml:space="preserve">
+    <value>Güncelleme mevcut: {0} ➜ {1}</value>
+  </data>
+  <data name="str_open" xml:space="preserve">
+    <value>Aç</value>
+  </data>
+  <data name="str_preview_image_vector" xml:space="preserve">
+    <value>Vektör resim önizlemesi ({0}x{1} px at {2} dpi)</value>
+  </data>
+  <data name="str_preview_svg" xml:space="preserve">
+    <value>Scalable Vector Graphic önizlemesi</value>
+  </data>
+  <data name="str_portable" xml:space="preserve">
+    <value>Taşınabilir</value>
+  </data>
+  <data name="str_clear_clipboard_tooltip" xml:space="preserve">
+    <value>İçerik kaydedildikten sonra panoyu temizler.</value>
+  </data>
+  <data name="str_enable_live_clipboard_update" xml:space="preserve">
+    <value>İçeriği güncel tut</value>
+    <comment>Checkbox to enable live clipboard updates in the preview/rename dialog</comment>
+  </data>
+  <data name="str_enable_live_clipboard_update_tooltip" xml:space="preserve">
+    <value>Pano değiştiğinde otomatik olarak güncelle</value>
+  </data>
+  <data name="str_autosave_tooltip" xml:space="preserve">
+    <value>Pano verilerini, herhangi bir diyalog göstermeksizin varsayılan dosya türünde kaydeder.
+Bu ayarı geçici olarak tersine çevirmek için SHIFT tuşunu basılı tutun.</value>
+  </data>
+  <data name="str_wizard_notify_on_updates" xml:space="preserve">
+    <value>Güncellemelerden haberdar et</value>
+  </data>
+  <data name="str_wizard_autosave_may_open_new_explorer" xml:space="preserve">
+    <value>Otomatik kaydetme işlemi, dosya gezgininin açılmasına neden olabilir (örneğin, bir alt klasöre yapıştırma yapıldığında)</value>
+  </data>
+  <data name="str_always_on_top" xml:space="preserve">
+    <value>Her zaman üstte</value>
+    <comment>Checkbox in window bar context menu.
+Allows to keep application window always on top (in foreground of other windows), even if not focussed.
+</comment>
+  </data>
+  <data name="str_append_to_file" xml:space="preserve">
+    <value>Dosyaya ekle</value>
+  </data>
+  <data name="str_append_tooltip" xml:space="preserve">
+    <value>Seçilen dosya zaten mevcutsa, içeriğini bu dosyaya ekler.
+(Yalnızca desteklenen dosya türleri için geçerlidir)</value>
+  </data>
+  <data name="str_append_not_supported" xml:space="preserve">
+    <value>"{0}" uzantısı için ekleme işlemi desteklenmiyor.</value>
+  </data>
+  <data name="str_replace" xml:space="preserve">
+    <value>Değiştir</value>
+  </data>
+  <data name="str_contextentry_paste_into_existing_file" xml:space="preserve">
+    <value>Bu dosyanın içine yapıştır</value>
+  </data>
+  <data name="str_append" xml:space="preserve">
+    <value>Ekle</value>
+  </data>
+  <data name="str_template_edit_subfolder_info" xml:space="preserve">
+    <value>CTRL tuşuna basılı tutularak "Dosyaya Yapıştır" (Paste Into File) işlemi gerçekleştirildiğinde, klasör şablonu klasör yoluna eklenir. Mutlak yollar da desteklenir ve bunlar mevcut klasörün yerini alır.</value>
+  </data>
+  <data name="str_template_edit_filename_info" xml:space="preserve">
+    <value>Dosya adı şablonu, dosya adını biçimlendirmek için kullanılır. </value>
+  </data>
+  <data name="str_subfolder_template" xml:space="preserve">
+    <value>Klasör şablonu</value>
+  </data>
+  <data name="str_language" xml:space="preserve">
+    <value>Lisan</value>
+  </data>
+  <data name="str_system_language" xml:space="preserve">
+    <value>Sistem lisanı</value>
+  </data>
+  <data name="str_preview_calendar" xml:space="preserve">
+    <value>Takvim önizlemesi ({0} etkinlik)</value>
+  </data>
+  <data name="str_wizard_tray_patching_img_only" xml:space="preserve">
+    <value>sadece görseller için</value>
+  </data>
+</root>
