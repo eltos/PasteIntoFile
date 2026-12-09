@@ -252,7 +252,12 @@ namespace PasteIntoFile {
         /// <returns></returns>
         private bool readClipboard() {
 
-            clipData = ClipboardContents.FromClipboard();
+            try {
+                clipData = ClipboardContents.FromClipboard();
+            } catch (Exception ex) {
+                MessageBox.Show(ex.Message, Resources.app_title, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return false;
+            }
 
             // Update extension dropdown list
             comExt.Items.Clear();
