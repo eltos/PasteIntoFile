@@ -132,9 +132,12 @@
         </None>
     </ItemGroup>
     <ItemGroup>
-        <Content Include="Resources\icon.ico" />
+        <EmbeddedResource Include="Resources\icon.ico" />
         <Content Include="Resources\icon.png" />
-        <Content Include="Resources\icon_dark.ico" />
+        <Content Include="Resources\icon_dark.ico">
+            <Link>icon_dark.ico</Link>
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </Content>
     </ItemGroup>
     <ItemGroup>
         <COMReference Include="SHDocVw">

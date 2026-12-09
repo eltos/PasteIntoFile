@@ -341,6 +341,11 @@ namespace PasteIntoFile {
                 };
                 icon.Visible = true;
 
+                // Context menu icon light/dark
+                monitor.SettingsChanged += (s, e) => {
+                    RegistryUtil.ReRegisterContextMenuEntries();
+                };
+
                 // Check for updates (async)
                 var backgroundTask = CheckForUpdates();
 

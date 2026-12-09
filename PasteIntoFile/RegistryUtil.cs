@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.IO;
 using System.Linq;
 using System.Windows.Forms;
 using Microsoft.Win32;
@@ -147,7 +148,10 @@ namespace PasteIntoFile {
             public virtual void Register() {
                 foreach (var classKey in OpenClassKeys()) {
                     var key = classKey.CreateSubKey(Key);
-                    key.SetValue("Icon", "\"" + Application.ExecutablePath + "\",0");
+                    var iconPath = IsDarkMode()
+                        ? Application.ExecutablePath
+                        : Path.Combine(Application.StartupPath, "icon_dark.ico");
+                    key.SetValue("Icon", "\"" + iconPath + "\",0");
                     if (AppliesTo() is string appliesTo) key.SetValue("AppliesTo", appliesTo);
                     Command?.Register(key);
                     if (SubCommands?.Length > 0) {
