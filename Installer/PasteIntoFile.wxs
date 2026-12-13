@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Wix xmlns="http://schemas.microsoft.com/wix/2006/wi" xmlns:netfx="http://schemas.microsoft.com/wix/NetFxExtension">
     <Product Language="1033" Id="*" UpgradeCode="D3BEE3F0-4EC0-44CC-ADDC-E7A3E133B9D2" Name="Paste Into File" Manufacturer="PasteIntoFile" Version="!(bind.FileVersion.mainExecutable)">
-        <Package InstallerVersion="100" Compressed="yes" />
+        <Package InstallerVersion="200" Compressed="yes" />
         <MediaTemplate EmbedCab="yes" />
         <Icon Id="icon.ico" SourceFile="SourceDir\PasteIntoFile.exe" />
         <Property Id="ARPPRODUCTICON" Value="icon.ico" />
@@ -29,7 +29,7 @@
     <!-- define installation folders -->
     <Fragment>
         <Directory Id="TARGETDIR" Name="SourceDir">
-            <Directory Id="ProgramFilesFolder">
+            <Directory Id="ProgramFiles64Folder">
                 <Directory Id="INSTALLFOLDER" Name="PasteIntoFile" />
             </Directory>
             <Directory Id="ProgramMenuFolder">
@@ -46,7 +46,7 @@
     <!-- register start menu shortcut -->
     <Fragment>
         <DirectoryRef Id="ProgramMenuFolder">
-            <Component Id="StartmenuShortcut" Guid="D885D8D6-9224-480F-BD8D-1F905E210E86">
+            <Component Id="StartmenuShortcut" Guid="1FD7597D-E713-4ECD-AC09-E375025EB430">
                 <Shortcut Id="StartMenuShortcut" Name="Paste Into File" Target="[INSTALLFOLDER]PasteIntoFile.exe" WorkingDirectory="INSTALLFOLDER" Icon="icon.ico" />
                 <!--<RemoveFolder Id="CleanupShortcut" Directory="AppProgramMenuFolder" On="uninstall" />-->
                 <RegistryValue Root="HKCU" Key="Software\PasteIntoFile\[ProductName]" Name="startmenushortcutinstalled" Type="integer" Value="1" KeyPath="yes" />
@@ -55,7 +55,7 @@
     </Fragment>
     <!-- register context menu entries (and remove on uninstall) -->
     <Fragment>
-        <Component Id="ContextMenuEntry" Directory="INSTALLFOLDER" Guid="4D3AA72B-AD0C-4CE8-A8CD-C6542089E1AF">
+        <Component Id="ContextMenuEntry" Directory="INSTALLFOLDER" Guid="FA924202-49A8-4264-B21B-8AE891A08576">
             <!-- install placeholders (will be filled in by InstallExecuteSequence > LaunchProgram) -->
             <RegistryValue Root="HKCU" Key="Software\Classes\Directory\shell\PasteIntoFile" Type="string" Name="MUIVerb" Value="Paste into file" />
             <RegistryValue Root="HKCU" Key="Software\Classes\Directory\Background\shell\PasteIntoFile" Type="string" Name="MUIVerb" Value="Paste into file" />
@@ -72,7 +72,7 @@
     </Fragment>
     <!-- register autostart into tray -->
     <Fragment>
-        <Component Id="AutostartTray" Directory="INSTALLFOLDER" Guid="744f34d7-5086-4c28-97f1-375dc8658256">
+        <Component Id="AutostartTray" Directory="INSTALLFOLDER" Guid="88CB3445-7696-422A-8307-5B4B30B6CE9E">
             <RegistryKey Root="HKCU" Key="Software\Microsoft\Windows\CurrentVersion\Run">
                 <RegistryValue Type="string" Name="PasteIntoFile" Value="&quot;[INSTALLFOLDER]PasteIntoFile.exe&quot; tray" />
             </RegistryKey>

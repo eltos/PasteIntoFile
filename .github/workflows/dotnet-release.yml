@@ -78,8 +78,8 @@ jobs:
         run: |
           cd Installer
           heat dir ../${{steps.build.outputs.path}} -dr INSTALLFOLDER -ag -cg ReleaseFragment -ke -srd -sfrag -nologo -pog:Binaries -pog:Documents -pog:Satellites -pog:Sources -pog:Content -t releaseFiles.xslt -out releaseFiles.wxs
-          candle releaseFiles.wxs
-          candle PasteIntoFile.wxs
+          candle -arch x64 releaseFiles.wxs
+          candle -arch x64 PasteIntoFile.wxs
           light -b ../${{steps.build.outputs.path}} releaseFiles.wixobj PasteIntoFile.wixobj -ext WixNetFxExtension -out Installer.msi
 
       - name: Upload release artifact
