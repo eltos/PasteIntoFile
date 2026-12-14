@@ -19,6 +19,7 @@
         <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
         <!-- Configuration: AnyCPU -->
         <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+        <Prefer32Bit>false</Prefer32Bit>
         <!-- Configuration: Installer, Portable -->
         <Flavor Condition=" '$(Flavor)' == '' ">Installer</Flavor>
     </PropertyGroup>
