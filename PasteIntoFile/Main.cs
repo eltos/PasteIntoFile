@@ -324,6 +324,25 @@ namespace PasteIntoFile {
                 }
 
                 // Tray icon
+                Dialog currentDialog = null;
+
+                void ShowOrFocusDialog() {
+                    // Check if dialog already exists and is not disposed
+                    if (currentDialog != null && !currentDialog.IsDisposed) {
+                        // Bring existing dialog to front
+                        currentDialog.Activate();
+                        currentDialog.BringToFront();
+                        if (currentDialog.WindowState == FormWindowState.Minimized) {
+                            currentDialog.WindowState = FormWindowState.Normal;
+                        }
+                    } else {
+                        // Create new dialog
+                        currentDialog = new Dialog(showDialogOverwrite: true);
+                        currentDialog.FormClosed += (s, e) => currentDialog = null;
+                        currentDialog.Show();
+                    }
+                }
+
                 NotifyIcon icon = new NotifyIcon();
                 void UpdateTrayIcon() {
                     icon.Icon = RegistryUtil.IsDarkTaskbar() ? Resources.app_icon : Resources.app_icon_dark;
@@ -332,12 +351,12 @@ namespace PasteIntoFile {
                 monitor.SettingsChanged += (s, e) => UpdateTrayIcon();
                 icon.Text = Resources.app_title;
                 icon.ContextMenu = new ContextMenu(new[] {
-                    new MenuItem(Resources.str_open_paste_into_file, (s, e) => new Dialog(showDialogOverwrite: true).Show()),
+                    new MenuItem(Resources.str_open_paste_into_file, (s, e) => ShowOrFocusDialog()),
                     new MenuItem(Resources.str_settings, (s, e) => new Wizard().Show()),
                     new MenuItem(Resources.str_exit, (s, e) => { Application.Exit(); }),
                 });
                 icon.MouseClick += (sender, eventArgs) => {
-                    if (eventArgs.Button == MouseButtons.Left) new Dialog(showDialogOverwrite: true).Show();
+                    if (eventArgs.Button == MouseButtons.Left) ShowOrFocusDialog();
                 };
                 icon.Visible = true;
 
