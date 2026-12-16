@@ -325,7 +325,7 @@ namespace PasteIntoFile {
 
                 // Tray icon
                 Dialog currentDialog = null;
-                
+
                 void ShowOrFocusDialog() {
                     // Check if dialog already exists and is not disposed
                     if (currentDialog != null && !currentDialog.IsDisposed) {
@@ -342,7 +342,7 @@ namespace PasteIntoFile {
                         currentDialog.Show();
                     }
                 }
-                
+
                 NotifyIcon icon = new NotifyIcon();
                 void UpdateTrayIcon() {
                     icon.Icon = RegistryUtil.IsDarkTaskbar() ? Resources.app_icon : Resources.app_icon_dark;
